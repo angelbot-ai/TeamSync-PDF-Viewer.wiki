@@ -14,6 +14,7 @@
 | ⚙️ [API Reference & Options](API-Reference-&-Options) | Complete options & parameter reference for `WebViewer` & `<DocumentViewer />` |
 | 🎨 [Annotations & Markup Guide](Annotations-&-Markup-Guide) | Freehand drawing, highlighters, geometric vector shapes, notes & hyperlinks |
 | 🛡️ [Redactions & PII Sanitization](Redactions-&-PII-Sanitization) | Binary vector redactions, text layer sanitization, regex PII scanning & discard options |
+| 📝 [Interactive Forms & Multi-Role Signatures](Interactive-Forms-&-Multi-Role-Signatures) | PDF form designer, multi-role template assignment, signature sticky index flags & SDK |
 | 💧 [Forensic Watermarking](Forensic-Watermarking) | Single centered or full-page tiled dynamic watermarking |
 | 🔌 [Plugin Architecture](Plugin-Architecture) | Creating custom extension modules with `ViewerPlugin` & `PluginContext` |
 
