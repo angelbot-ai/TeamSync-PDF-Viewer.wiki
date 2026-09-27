@@ -51,8 +51,12 @@ Signature Sticky / Index Flags make multi-page document signing effortless:
 
 - **Docked Viewport Flags**: Sticky flags appear on the right side of the viewer pane for every signature field assigned to the current user's role.
 - **Cross-Page Accessibility**: Even when the user is reading Page 1, signature flags for Page 2 or later remain visible in the viewport sidebar.
-- **1-Click Jump & Sign**: Clicking a flag immediately scrolls the document to the signature position and opens the signing modal.
+- **1-Click Jump & Sign (v2.1)**: Clicking a flag automatically navigates to the target page, smoothly scrolls the field into the center of the viewport (`scrollIntoView`), triggers a glowing pulse highlight animation, and focuses the field.
 - **Role-Filtered**: Only flags assigned to the current user's role are shown, preventing confusion between multiple signers.
+- **Enterprise Security Hardening (v2.1)**:
+  - Typed signatures strictly escape XML entities before SVG generation to prevent stored SVG injection.
+  - Image uploads enforce strict MIME type whitelisting (`image/png`, `image/jpeg`, `image/webp`).
+  - AcroForm export decodes signature Data URLs in memory without triggering network requests.
 
 ---
 
